@@ -3,7 +3,7 @@
 
 - 🔭 I’m interested in **Open Source Contribution**
 
-- 🌱 I’m currently learning **Android Development, Web Development**
+- 🌱 I’m currently learning **ServiceNow Development, Android Development, Web Development**
 
 - 👨‍💻 All of my projects are available at....
 
